@@ -3850,7 +3850,7 @@ pfDB["quests"]["esES-turtle"] = {
   [805] = {
     ["D"] = "Tus pruebas contra la Horda de Fuego han terminado... aquí en el Valle. Pero quiero que informes de tus hallazgos.$B$BVe al pueblo troll de Sen\'jin y busca al Maestro Gadrin. El pueblo de Sen\'jin está al este del valle, luego a la derecha en la bifurcación.$B$BCuéntale a Gadrin sobre la Horda de Fuego, y que han llegado al Valle de los Retos. Descubre de él si ya han llegado a Sen\'jin.$B$BVe, $N, y sé rápido. Temo que el mal encontrado en el Coven de la Horda de Fuego es solo el heraldo de una amenaza mayor...",
     ["O"] = "Habla con el Maestro Gadrin en la Aldea Sen\'jin.",
-    ["T"] = "Informe a la Aldea Sen\'jin",
+    ["T"] = "Preséntate en el Poblado Sen\'jin",
   },
   [806] = {
     ["D"] = "¡No podemos permitir que el Filo Ardiente tenga un punto de apoyo en Durotar! Debemos destruirlos antes de que su mal se extienda.$B$BHe realizado mis propias investigaciones y descubrí que un brujo del Filo Ardiente, el goblin Fizzle Darkstorm, ha acampado dentro de la Cresta del Trueno, al noroeste. Allí, él y sus secuaces cultistas esparcen el caos.$B$B¡Encuentra y derrota a Fizzle, y tráeme su garra muerta!",
