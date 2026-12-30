@@ -7696,7 +7696,7 @@ pfDB["quests"]["esES-turtle"] = {
   [2161] = {
     ["D"] = "Disculpa, ¿puedes ayudarme?$B$BTengo una carga de comida aquí. Caminé por el camino y me enfrenté a escórpidos, arañas y ¡peores cosas! Traje la comida al Valle de los Retos porque pensé que la necesitaban y me gusta ayudar. ¡Pero no necesitan comida! Ahora tengo que llevarla de vuelta a Cerro Cortez y tengo miedo de todas las bestias en el camino...$B$B¿Puedes llevarla por mí? Solo soy un peón, pero tú eres un héroe. ¡No temes a nada!$B$BLlévala al tabernero Grosk en la posada de Cerro Cortez. ¡Gracias!",
     ["O"] = "Lleva la Carga de Ukor al Tabernero Grosk en Cerro del Cuervo.",
-    ["T"] = "La Carga de un Peón",
+    ["T"] = "Un Cargamento de Peón",
   },
   [2178] = {
     ["D"] = "¿Hueles ese delicioso aroma? Es mi receta secreta, $N: estofado de zancudo fresco. ¡Delicioso!$B$B¿Quizás estarías interesado en aprender la receta?$B$BAntes de enseñarte la receta, tendrás que demostrar que puedes manejar a las bestias.$B$BAhora, no espero que domes uno y lo montes de regreso a mí, pero si puedes matar a algunos y traerme un poco de su jugosa carne, podría estar persuadido a mostrarte los caminos del estofado de zancudo.",
