@@ -3812,7 +3812,7 @@ pfDB["quests"]["esES-turtle"] = {
   [791] = {
     ["D"] = "La edad me ha vuelto inútil en la batalla. Ahora me hago útil de otras maneras.$B$BDesde este punto de observación, vigilo a los invasores. A medida que nuestra fuerza aquí crece, me encuentro tocando el cuerno de señal cada vez menos.$B$BPara pasar el tiempo, fabrico bienes para ayudar a los guerreros más jóvenes y capaces a defender nuestra tierra natal.$B$BPara ti, puedo fabricarte una bolsa para tus pertenencias. Si un artículo así te sería útil, tráeme un poco de lona, un material común entre los humanos y los centauros.",
     ["O"] = "Furl Ceja Fruncida en la torre de vigilancia de Cerro Cortante quiere 8 Retales de Lona.",
-    ["T"] = "Lleva tu Peso",
+    ["T"] = "Asume Tu Responsabilidad",
   },
   [792] = {
     ["D"] = "Confío en que el Valle de los Retos te enseñará mucho, joven $c.$B$BFui enviado al Valle para guiarte, pero he descubierto una creciente corrupción aquí...$B$BUn grupo que se hace llamar la Horda de la Llama tiene un aquelarre aquí en el Valle de los Retos. Están al acecho en una cueva al noreste, y sus Familiares Viles han salido de su boca para causar estragos.$B$BComo tu primera tarea contra la Horda de la Llama, te pido que derrotes a estos familiares. Mata a muchos y, si sobrevives, regresa conmigo.",
