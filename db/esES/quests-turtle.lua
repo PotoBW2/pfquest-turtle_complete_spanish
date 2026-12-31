@@ -3915,7 +3915,7 @@ pfDB["quests"]["esES-turtle"] = {
   [818] = {
     ["D"] = "Aunque mis ojos fallan, todavía puedo ver lo suficientemente claro. Más a menudo debo confiar en mis habilidades alquímicas para ayudarme en magias que antes me resultaban fáciles. Pero me niego a tomar un aprendiz, ningún troll u orco lo suficientemente digno se ha presentado.$B$B¿Eres digno? Sí, por supuesto que lo eres... por supuesto que crees que lo eres.$B$BNecesito algunas cosas. ¿Las conseguirás para mí?$B$BNecesito ojos de makrura intactos y viales de moco de araña. Puedes encontrarlos en cualquier makrura o araña en Durotar. Hablaremos de nuevo pronto.",
     ["O"] = "Lleva 4 Ojos de Makrura Intactos y 8 viales de Moco de Rondador al Maestro Vornal en la Aldea Sen\'jin.",
-    ["T"] = "Un Espíritu Solvente",
+    ["T"] = "Un Espíritu Responsable",
   },
   [819] = {
     ["D"] = "Una pequeña placa en uno de los extremos del barril dice:$B$B\"Chen Stormstout-$B$BQue tu espíritu se eleve y siempre eleve tus espíritus.\"",
