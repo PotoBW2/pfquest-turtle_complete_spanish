@@ -1238,6 +1238,7 @@ pfDB["units"]["esES-turtle"] = {
   [3108] = "Reptador de Espuma Escamado",
   [3114] = "Guardia de Batalla Crines de Acero",
   [3116] = "Saqueadora Viento Seco",
+  [3119] = "Bracero Kolkar",
   [3120] = "Avanzada Kolkar",
   [3123] = "Rojomorro Garrasangre",
   [3124] = "Trabajador Escórpido",
