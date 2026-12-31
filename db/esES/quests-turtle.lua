@@ -3900,7 +3900,7 @@ pfDB["quests"]["esES-turtle"] = {
   [815] = {
     ["D"] = "¡Bah! Casi olvido que necesito preparar el desayuno.$B$B$N, muévete y consígueme algunos huevos de colazote. Necesitaré al menos tres de ellos si voy a tener suficiente para la comida de mañana.$B$BLos colazotes Garragil pueden ser feroces y proteger sus huevos hasta la muerte más a menudo de lo que no. A veces entierran sus huevos demasiado profundo en la tierra para desenterrarlos de manera segura, pero si te diriges a las Islas del Eco al sureste de la Aldea Sen\'jin, generalmente los encontrarás por todas esas islas.",
     ["O"] = "Lleva 3 Huevos de Colazote a la Cociner Torka en Cerro Cortado.",
-    ["T"] = "Rompe Algunos Huevos",
+    ["T"] = "Romper Huevos",
   },
   [816] = {
     ["D"] = "$N, por favor, ¿puedes ayudarme? Mi hijo Kron salió a cazar hace días y aún no ha regresado. Se fue hacia el oeste, hacia los Baldíos, para cazar crocoliscos a lo largo del Río Furia del Sur. Temo lo peor.$B$BAunque era fuerte, su orgullo obstinado siempre lo metía en problemas. Le advertí que los crocoliscos eran poderosos y viciosos. Se enojó y se marchó.$B$BSi no puedes encontrarlo, al menos tráeme una señal de su destino... incluso si tienes que abrir el estómago de cada crocolisco a lo largo del Río Furia del Sur.",
