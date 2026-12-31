@@ -3855,7 +3855,7 @@ pfDB["quests"]["esES-turtle"] = {
   [806] = {
     ["D"] = "¡No podemos permitir que el Filo Ardiente tenga un punto de apoyo en Durotar! Debemos destruirlos antes de que su mal se extienda.$B$BHe realizado mis propias investigaciones y descubrí que un brujo del Filo Ardiente, el goblin Fizzle Darkstorm, ha acampado dentro de la Cresta del Trueno, al noroeste. Allí, él y sus secuaces cultistas esparcen el caos.$B$B¡Encuentra y derrota a Fizzle, y tráeme su garra muerta!",
     ["O"] = "Lleva la Garra de Fizzle a Orgnil Cicatriz del Alma en Cerro Cortante.",
-    ["T"] = "Tormentas Oscuras",
+    ["T"] = "Oscuras Tormentas",
   },
   [807] = {
     ["D"] = "Mis exploradores informan que algunos de los animales salvajes se han infectado con una corrupción demoníaca. Deambulan entre sus hermanos como bestias normales, pero el poder maligno fluye a través de ellos. ¡Ardiendo dentro de cada uno hay un corazón chamuscado por la magia oscura! ¡Estas bestias deben ser destruidas!$B$BSi encuentras a un animal así mientras exploras, mátalo y recoge su corazón chamuscado. Tráeme lo que encuentres en tus viajes para estudiarlo y luego los destruiré.",
