@@ -3787,7 +3787,7 @@ pfDB["quests"]["esES-turtle"] = {
   [786] = {
     ["D"] = "Baja la voz, $c. Los centauros Kolkar están justo al otro lado de la cresta al oeste en el Despeñadero Kolkar.$B$BAnoche, mientras estaban asaltando, me colé en su aldea y descubrí que esas bestias sucias tienen un ataque de tres niveles planeado contra los trolls y orcos de Durotar.$B$BNo debemos permitir que su invasión se concrete. Tal vez puedas reunir la fuerza necesaria para infiltrarte en el Despeñadero Kolkar y destruir sus planes de ataque.$B$BLa última vez que vi, los habían dividido entre tres de sus líderes.",
     ["O"] = "Lar Colmillo Sigiloso fuera de la Aldea Sen\'jin quiere que destruyas los 3 conjuntos de Planes de Ataque guardados dentro de la Grieta Kolkar.",
-    ["T"] = "Frustrando la Agresión Kolkar",
+    ["T"] = "Frustrar los Planes Kolkar",
   },
   [787] = {
     ["D"] = "Throm\'ka, $c. Soy Eitrigg, encargado por Thrall de supervisar el entrenamiento de los reclutas.$b$bLa Horda ha cambiado de lo que una vez fue. Hubo un tiempo en que dejé la Horda, desilusionado por la creciente influencia de los peones sedientos de poder de la Legión Ardiente. Durante mi exilio, fui hecho prisionero por un grupo de humanos, pero fui rescatado por el Jefe de Guerra. Al escuchar su visión de la Horda libre de influencia demoníaca, guiada por los chamanes, regresé.$b$bGornek tendrá más instrucciones para ti.",
